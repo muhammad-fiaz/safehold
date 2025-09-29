@@ -1,133 +1,36 @@
 {
-	"version": "2.0.0",
-	"tasks": [
-		{
-			"label": "Build safehold",
-			"type": "shell",
-			"command": "cargo build",
-			"isBackground": false,
-			"problemMatcher": [
-				"$rustc"
-			],
-			"group": "build"
-		},
-		{
-			"label": "Build safehold",
-			"type": "shell",
-			"command": "cargo build",
-			"isBackground": false,
-			"problemMatcher": [
-				"$rustc"
-			],
-			"group": "build"
-		},
-		{
-			"label": "Build safehold",
-			"type": "shell",
-			"command": "cargo build",
-			"isBackground": false,
-			"problemMatcher": [
-				"$rustc"
-			],
-			"group": "build"
-		},
-		{
-			"label": "Build safehold",
-			"type": "shell",
-			"command": "cargo build",
-			"isBackground": false,
-			"problemMatcher": [
-				"$rustc"
-			],
-			"group": "build"
-		},
-		{
-			"label": "Build safehold",
-			"type": "shell",
-			"command": "cargo build",
-			"isBackground": false,
-			"problemMatcher": [
-				"$rustc"
-			],
-			"group": "build"
-		},
-		{
-			"label": "Build safehold",
-			"type": "shell",
-			"command": "cargo build",
-			"isBackground": false,
-			"group": "build"
-		},
-		{
-			"label": "Build safehold",
-			"type": "shell",
-			"command": "cargo build",
-			"isBackground": false,
-			"group": "build"
-		},
-		{
-			"label": "Build safehold",
-			"type": "shell",
-			"command": "cargo build",
-			"isBackground": false,
-			"group": "build"
-		},
-		{
-			"label": "Build safehold",
-			"type": "shell",
-			"command": "cargo build",
-			"isBackground": false,
-			"group": "build"
-		},
-		{
-			"label": "Run tests",
-			"type": "shell",
-			"command": "cargo test",
-			"isBackground": false,
-			"problemMatcher": [
-				"$rustc"
-			],
-			"group": "build"
-		},
-		{
-			"label": "Run tests",
-			"type": "shell",
-			"command": "cargo test --test cli_export_run",
-			"isBackground": false,
-			"problemMatcher": [
-				"$rustc"
-			],
-			"group": "build"
-		},
-		{
-			"label": "Build with GUI",
-			"type": "shell",
-			"command": "cargo build --features gui",
-			"isBackground": false,
-			"problemMatcher": [
-				"$rustc"
-			],
-			"group": "build"
-		},
-		{
-			"label": "Build with GUI",
-			"type": "shell",
-			"command": "cargo build --features gui",
-			"isBackground": false,
-			"problemMatcher": [
-				"$rustc"
-			],
-			"group": "build"
-		},
-		{
-			"label": "Build with GUI",
-			"type": "shell",
-			"command": "cargo build --features gui",
-			"isBackground": false,
-			"problemMatcher": [
-				"$rustc"
-			],
-			"group": "build"
-		}
-	]
+  "version": "2.0.0",
+  "options": {
+    "cwd": "${workspaceFolder}"
+  },
+  "tasks": [
+    {
+      "label": "folder-open",
+      "dependsOn": ["eslint-check"],
+      "runOptions": {
+        "runOn": "folderOpen"
+      },
+      "hide": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "eslint-check",
+      "type": "process",
+      "command": "sh",
+      "args": [".vscode/eslint-check.sh"],
+      "windows": {
+        "command": "cmd.exe",
+        "args": ["/d", "/c", ".vscode\\eslint-check.cmd"]
+      },
+      "isBackground": true,
+      "hide": true,
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "never",
+        "panel": "dedicated",
+        "echo": false,
+        "close": true
+      }
+    }
+  ]
 }
