@@ -18,7 +18,6 @@ safehold
 Thumbs.db
 
 # IDE files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -27,3 +26,5 @@ Thumbs.db
 *.backup
 *.bak
 *~
+config.bat
+node_modules
